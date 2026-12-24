@@ -1,0 +1,15 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "br.app.apppulso",
+      "sha256_cert_fingerprints": [
+        "64:6C:75:77:73:6A:70:BA:17:1B:3B:0C:E8:75:29:10:4C:C0:E7:23:8F:4C:3E:4B:86:4A:EE:F4:1B:26:4C:9F",
+        "EB:E7:2B:25:61:E9:A0:C6:3D:F8:77:5C:4A:A1:90:F6:08:47:81:A0:2B:8E:48:BF:22:A6:C1:36:7B:41:03:DD",
+        "70:88:FE:14:AE:3C:55:F0:FF:8D:83:20:D7:FC:71:45:6C:25:20:5C:05:3E:F8:B5:FD:C0:F6:05:65:91:63:F2",
+        "D9:7E:44:EB:28:BB:0B:AA:3F:7F:3E:83:5D:8B:6D:B2:93:D3:69:49:C5:68:4E:10:05:AA:CB:97:AC:21:B9:80"
+      ]
+    }
+  }
+]
